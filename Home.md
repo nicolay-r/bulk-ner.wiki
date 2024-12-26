@@ -16,7 +16,7 @@ ner_model = dynamic_init(src_dir=join(TestTransformersNERPipeline.CURRENT_DIR, "
                                  class_filepath="dp_130.py",
                                  class_name="DeepPavlovNER")(model="ner_ontonotes_bert")
 
-annotator = NERAnnotator(ner_model=ner_model,chunk_limit=128)
+annotator = NERAnnotator(ner_model=ner_model, chunk_limit=128)
 
 data_it = annotator.iter_annotated_data(
     data_dict_it=[{"text": [TestTransformersNERPipeline.text]}],
