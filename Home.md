@@ -22,9 +22,9 @@ from bulk_ner.api import NERAnnotator
 from bulk_ner.src.service_dynamic import dynamic_init
 
 
-ner_model = dynamic_init(src_dir=join(TestTransformersNERPipeline.CURRENT_DIR, "../models"),
-                                 class_filepath="dp_130.py",
-                                 class_name="DeepPavlovNER")(model="ner_ontonotes_bert")
+ner_model = dynamic_init(src_dir="models",
+                         class_filepath="dp_130.py",
+                         class_name="DeepPavlovNER")(model="ner_ontonotes_bert")
 
 annotator = NERAnnotator(ner_model=ner_model, chunk_limit=128)
 
