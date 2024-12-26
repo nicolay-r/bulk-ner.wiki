@@ -11,6 +11,7 @@ texts = [
   # Text example
   {"text": "It was in July, 1805, and the speaker was the well-known Anna Pávlovna"},
   # other texts
+  # ...
 ]
 ```
 
