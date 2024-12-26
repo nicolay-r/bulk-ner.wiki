@@ -32,4 +32,7 @@ data_it = annotator.iter_annotated_data(data_dict_it=texts, prompt="{text}")
     
 for data in data_it:
     # Handle your NER data here ...
+    print(data["result"])
+    # Output:
+    # ['It was in', ['July , 1805', 'DATE', 0], ', and the speaker was the well - known', ['Anna Pávlovna', 'PERSON', 1]]
 ```
