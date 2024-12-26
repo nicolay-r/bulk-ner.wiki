@@ -28,7 +28,7 @@ ner_model = dynamic_init(src_dir="models",
 
 annotator = NERAnnotator(ner_model=ner_model, chunk_limit=128)
 
-data_it = annotator.iter_annotated_data(data_dict_it=texts, prompt="{text}")
+data_it = annotator.iter_annotated_data(data_dict_it=texts, prompt="{text}", batch_size=10)
     
 for data in data_it:
     # Handle your NER data here ...
