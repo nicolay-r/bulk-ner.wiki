@@ -6,7 +6,7 @@
 # API 
 
 For the given text:
-```
+```python
 text = "It was in July, 1805, and the speaker was the well-known Anna Pávlovna" \
        " Schérer, maid of honor and favorite of the Empress Márya Fëdorovna."
 ```
