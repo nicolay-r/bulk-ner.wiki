@@ -5,6 +5,12 @@
 
 # API 
 
+For the given text:
+```
+text = "It was in July, 1805, and the speaker was the well-known Anna Pávlovna" \
+       " Schérer, maid of honor and favorite of the Empress Márya Fëdorovna."
+```
+
 This is a simple example of API usage:
 
 ```python
@@ -18,9 +24,7 @@ ner_model = dynamic_init(src_dir=join(TestTransformersNERPipeline.CURRENT_DIR, "
 
 annotator = NERAnnotator(ner_model=ner_model, chunk_limit=128)
 
-data_it = annotator.iter_annotated_data(
-    data_dict_it=[{"text": [TestTransformersNERPipeline.text]}],
-    prompt="{text}")
+data_it = annotator.iter_annotated_data(data_dict_it=[{"text": [text]}], prompt="{text}")
     
 for data in data_it:
     # Handle your NER data here ...
