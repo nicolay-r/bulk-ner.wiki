@@ -13,6 +13,8 @@ Such lists contain the following information:
 * Index of the entity
 
 Here is an example:
+
+
 ![ner-formatting-small](https://github.com/user-attachments/assets/87a48788-0192-4f96-ad83-64eb3a308306)
 
 
