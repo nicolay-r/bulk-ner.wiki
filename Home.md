@@ -6,7 +6,9 @@
 # Output Formatting
 
 We use the most accessible format and represent the output content as a `list`.
+
 Entries of `list` types are refer to **recognized Named Entities**.
+
 Such lists contain the following information:
 * Value of the Named Entity
 * Type of the named entity
