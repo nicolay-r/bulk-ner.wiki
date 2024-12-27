@@ -3,6 +3,19 @@
 * [API](#api)
 
 
+# Output Formatting
+
+We use the most accessible format and represent the output content as a `list`.
+Entries of `list` types are refer to **recognized Named Entities**.
+Such lists contain the following information:
+* Value of the Named Entity
+* Type of the named entity
+* Index of the entity
+
+Here is an example:
+![ner-formatting-small](https://github.com/user-attachments/assets/87a48788-0192-4f96-ad83-64eb3a308306)
+
+
 # API 
 
 For the given text:
