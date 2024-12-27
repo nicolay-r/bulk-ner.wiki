@@ -1,5 +1,6 @@
 # Contents
 
+* [Output Formatting](#output-formatting)
 * [API](#api)
 
 
